@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sovereign Grace Dating</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f7f7f7;
+      color: #222;
+    }
+
+    header {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 30px;
+    }
+
+    nav {
+      background: #34495e;
+      text-align: center;
+      padding: 12px;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #f1c40f;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      margin: 20px auto;
+      max-width: 400px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    input, textarea {
+      width: 85%;
+      padding: 10px;
+      margin: 8px 0;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+
+    .btn {
+      background: #2c3e50;
+      color: white;
+      padding: 12px 20px;
+      border: none;
+      cursor: pointer;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+
+    .btn:hover {
+      background: #1a252f;
+    }
+
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Sovereign Grace Dating</h1>
+  <p>A Christ-centered community for Christian singles</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#create">Create Profile</a>
+  <a href="#browse">Browse</a>
+  <a href="#safety">Safety</a>
+</nav>
+
+<section id="about">
+  <h2>About</h2>
+  <p>
+    Sovereign Grace Dating is a Christian-focused community designed to help believers
+    connect, build friendships, and pursue Christ-centered relationships.
+  </p>
+</section>
+
+<section id="create">
+  <h2>Create Your Profile</h2>
+
+  <div class="card">
+    <input type="text" placeholder="Full Name"><br>
+    <input type="number" placeholder="Age"><br>
+    <input type="text" placeholder="Church / Location"><br>
+    <textarea placeholder="About you"></textarea><br>
+    <input type="text" placeholder="Faith / Interests"><br>
+    <button class="btn">Create Profile</button>
+  </div>
+</section>
+
+<section id="browse">
+  <h2>Community Members</h2>
+
+  <div class="card">
+    <p><strong>Sample Profile:</strong></p>
+    <p>Age: 19</p>
+    <p>Enjoys worship, sports, serving</p>
+  </div>
+
+  <div class="card">
+    <p><strong>Sample Profile:</strong></p>
+    <p>Age: 21</p>
+    <p>Faith-driven, loves Bible study</p>
+  </div>
+</section>
+
+<section id="safety">
+  <h2>Community Guidelines</h2>
+  <p>
+    This platform is designed for respectful, Christ-centered communication.
+    Be kind, honest, and grounded in biblical values.
+  </p>
+</section>
+
+<footer>
+  <p>Sovereign Grace Dating © 2026</p>
+</footer>
+
+</body>
+</html>
